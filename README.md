@@ -21,9 +21,13 @@ CustomerIQ is a web app that uses K-Means to group customers by annual income an
 ## Project structure
 
  `backend/main.py` - FastAPI app and CSV upload endpoint 
+ 
  `backend/segmentation.py` - Feature scaling and K-Means clustering 
+ 
  `frontend/app/page.tsx` - CustomerIQ dashboard 
+ 
  `frontend/app/CustomerScatterPlot.tsx` - Interactive scatter plot 
+ 
  `notebook/` - Original Jupyter notebook 
 
 ## Run locally on Windows
