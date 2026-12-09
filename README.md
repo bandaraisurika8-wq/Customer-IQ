@@ -12,7 +12,10 @@ CustomerIQ is a web app that uses K-Means to group customers by annual income an
 ## Technology stack
 
  Frontend - Next.js, React, TypeScript, Tailwind CSS, Recharts 
+
+ 
  Backend  - Python, FastAPI, Uvicorn 
+ 
  Data processing and clustering  - pandas, NumPy, scikit-learn 
 
 ## Project structure
